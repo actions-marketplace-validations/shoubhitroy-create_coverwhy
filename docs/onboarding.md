@@ -6,23 +6,23 @@ Everything runs locally — no uploads, no tokens, no third-party services.
 
 ## Minute 1 — Try the browser demo (zero install)
 
-1. Open the [browser demo](https://shoubhitroy-create.github.io/coverwhy/) or open `docs/index.html` from this checkout. Select **Try the demo** in the candidate (on the older page, choose the Go example showing 40% → 80%).
+1. Open the [browser demo](https://shoubhitroy-create.github.io/coverwhy/) or open `docs/index.html` from this checkout. Select **Try the demo** (the Go example showing 40% → 80%).
 2. Read the two counts: **8 → 8 covered statements, 20 → 10 measured statements**. The percentage doubled without an increase in the number covered.
-3. Open **Show files and packages** on the candidate page. One untested file is missing from the later report. Was the file removed, or did the test job leave it out? Check the file change and CI settings; the counts can't decide that for you.
+3. Open **Show files and packages**. One untested file is missing from the later report. Was the file removed, or did the test job leave it out? Check the file change and CI settings; the counts can't decide that for you.
 4. Have your own two reports, or wondering about skipped tests? Follow **[What should I check next?](read-a-first-result.md)**. JUnit test results are compared in the CLI, not in the browser.
 
 ## Minute 2 — Install the CLI (Python 3.9+, zero dependencies)
 
-Use v0.7.0; the optional artifact-download command requires v0.6.3 or later.
+Use v0.7.2; the optional artifact-download command requires v0.6.3 or later. Choose a new, unused virtual environment directory for this trial.
 
 ```bash
 python3 -m venv /tmp/coverwhy-try
-/tmp/coverwhy-try/bin/pip install --quiet coverwhy==0.7.0
+/tmp/coverwhy-try/bin/pip install --quiet coverwhy==0.7.2
 /tmp/coverwhy-try/bin/coverwhy --version
-# Expected: coverwhy 0.7.0
+# Expected: coverwhy 0.7.2
 ```
 
-*(Check availability on [PyPI](https://pypi.org/project/coverwhy/) and [GitHub Releases](https://github.com/shoubhitroy-create/coverwhy/releases). Rollback/cleanup: `rm -rf /tmp/coverwhy-try`, or remove the single workflow file if testing in CI.)*
+*(Check availability on [PyPI](https://pypi.org/project/coverwhy/) and [GitHub Releases](https://github.com/shoubhitroy-create/coverwhy/releases). Rollback/cleanup: if you created the disposable environment, remove just that folder using your file manager; remove the single added workflow file if testing in CI.)*
 
 ## Minutes 3–4 — Run on your own repository
 
