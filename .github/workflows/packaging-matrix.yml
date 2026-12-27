@@ -94,7 +94,7 @@ jobs:
           cd "$RUNNER_TEMP"
           VER="$("$BIN/coverwhy" --version)"
           echo "version=$VER"
-          test "$VER" = "coverwhy 0.7.1"
+          test "$VER" = "coverwhy 0.7.2"
           "$BIN/coverwhy-baseline" --help > /dev/null
 
           # Real walkthrough fixtures
@@ -193,6 +193,6 @@ jobs:
           # Uninstall & reinstall from sdist
           "$BIN/pip" uninstall -y --quiet coverwhy
           "$BIN/pip" install --quiet --no-deps "$RUNNER_TEMP"/dist/*.tar.gz
-          test "$("$BIN/coverwhy" --version)" = "coverwhy 0.7.1"
+          test "$("$BIN/coverwhy" --version)" = "coverwhy 0.7.2"
           "$BIN/coverwhy-tests" --help > /dev/null
           echo "ALL PACKAGING CHECKS PASSED"

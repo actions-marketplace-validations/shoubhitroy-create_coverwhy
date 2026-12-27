@@ -2,6 +2,13 @@
 
 All notable changes to CoverWhy are documented in this file.
 
+## [0.7.2] (unreleased)
+
+A narrow LCOV coverage-gate correctness fix. No new formats, flags or runtime dependencies.
+
+### Fixed
+- LCOV reports now check the declared line count against distinct measured line identities in each source section, rather than allowing repeated line records to hide missing evidence. Coverage thresholds fail closed when the report is incomplete, and ungated results retain the observed counts with an explicit incomplete-evidence warning. Valid repeated records still merge as before, including the existing coverage.py empty-module compatibility. The browser follows the same completeness rule.
+
 ## [0.7.1] - 2026-12-26
 
 Correctness, safety and compatibility fixes on top of 0.7.0. No new formats, flags or runtime dependencies. Default JSON keys keep their names and types.
