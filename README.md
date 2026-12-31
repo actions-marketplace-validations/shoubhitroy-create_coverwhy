@@ -7,7 +7,7 @@ $ coverwhy-tests diagnose results.xml
 14 of 100 tests failed. 12 of them report the same error: ConnectionRefusedError: [Errno 111] Connection refused: orders-db at 127.0.0.1:<port>.
 ```
 
-**Try a test report locally.** Open `docs/index.html` from the matching release checkout and choose a JUnit file or an example. For coverage reports, use the [live page](https://shoubhitroy-create.github.io/coverwhy/). Files stay in your browser.
+**Try a saved test report (no install).** Open the [live page](https://shoubhitroy-create.github.io/coverwhy/#one), choose **One test report**, and select your existing JUnit XML file(s). For coverage reports, choose **Coverage**. For a version-matched offline copy, open `docs/index.html` from the matching release checkout. Files stay in your browser.
 
 | You have | Command | You learn |
 | --- | --- | --- |
